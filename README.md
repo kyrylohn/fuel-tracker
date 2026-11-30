@@ -1,5 +1,16 @@
 # Fuel tracker («Бак»)
 
+<p align="center"><img src="docs/cover.jpg" alt="Fuel tracker: fuel log, costs, service reminders and tyres" width="100%"></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/node-22.13%2B-339933?logo=node.js&logoColor=white" alt="Node.js 22.13+">
+  <img src="https://img.shields.io/badge/dependencies-0-blue" alt="Zero dependencies">
+  <img src="https://img.shields.io/badge/SQLite-node%3Asqlite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/PWA-installable-5A0FC8" alt="PWA">
+  <img src="https://img.shields.io/badge/UI-UA%20%7C%20EN-ffd500" alt="UI: Ukrainian and English">
+</p>
+
 A self-hosted car log as an installable web app (PWA). It is a lightweight replacement for apps like Fuelio, for one car.
 
 **Fuel**
@@ -30,6 +41,12 @@ About the code:
 - **Zero dependencies.** Node.js 22.13+ and its built-in SQLite (`node:sqlite`). There is no `npm install`.
 - **Interface language: Ukrainian (default) or English.** Switch it under **«Ще → Мова / Language»**; the setting is global, applies to the whole interface and to server-generated texts, and the login page follows the last language used on the device. Home Assistant hook texts and push notifications stay Ukrainian.
 - **Prices and exchange rates are Ukraine-specific.** Prices come from WOG, OKKO and Minfin; exchange rates come from the National Bank of Ukraine. Elsewhere, set `PRICES=0` and enter prices manually.
+
+## Screenshots
+
+| Log | Stats | Service |
+|:---:|:---:|:---:|
+| <img src="docs/screen-log.png" alt="Fill-up log with consumption and WOG wallet" width="260"> | <img src="docs/screen-stats.png" alt="Statistics: totals, consumption, cost per km" width="260"> | <img src="docs/screen-service.png" alt="Service reminders by time and distance" width="260"> |
 
 ## Requirements
 
