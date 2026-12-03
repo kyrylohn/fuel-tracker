@@ -3,6 +3,7 @@
 <p align="center"><img src="docs/cover.jpg" alt="Fuel tracker: fuel log, costs, service reminders and tyres" width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/kyrylohn/fuel-tracker/actions/workflows/test.yml"><img src="https://github.com/kyrylohn/fuel-tracker/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/node-22.13%2B-339933?logo=node.js&logoColor=white" alt="Node.js 22.13+">
   <img src="https://img.shields.io/badge/dependencies-0-blue" alt="Zero dependencies">

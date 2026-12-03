@@ -9,5 +9,5 @@
     "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
   },
   "engines": { "node": ">=22.13" },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
